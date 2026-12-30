@@ -1,0 +1,74 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nimbus AI | Company Knowledge Assistant</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app">
+        <aside class="sidebar">
+            <div class="brand">
+                <div class="logo">N</div>
+                <div>
+                    <h2>Nimbus AI</h2>
+                    <p>Knowledge Assistant</p>
+                </div>
+            </div>
+
+            <button id="newChatBtn" class="new-chat">+ New conversation</button>
+
+            <div class="sidebar-section">
+                <p class="section-label">YOUR WORKSPACE</p>
+                <div class="workspace-item">📁 Company Knowledge Base</div>
+                <div class="workspace-item">🔗 Google Drive</div>
+            </div>
+
+            <div class="sidebar-bottom">
+                <div class="status-dot"></div>
+                <span>AI Assistant</span>
+                <span class="online">Online</span>
+            </div>
+        </aside>
+
+        <main class="main">
+            <header class="topbar">
+                <div>
+                    <h3>Company Knowledge Assistant</h3>
+                    <p>Ask questions about your company's documents</p>
+                </div>
+                <button id="syncBtn" class="sync-btn">↻ Sync Drive</button>
+            </header>
+
+            <section class="chat-area" id="chatArea">
+                <div class="welcome" id="welcome">
+                    <div class="welcome-icon">✦</div>
+                    <h1>How can I help you today?</h1>
+                    <p>Ask anything about your company policies, processes, and documents.</p>
+
+                    <div class="suggestions">
+                        <button class="suggestion">What is our refund policy?</button>
+                        <button class="suggestion">What does SOP-SEC-014 cover?</button>
+                        <button class="suggestion">What are the compliance requirements?</button>
+                        <button class="suggestion">What is our supplier delivery schedule?</button>
+                    </div>
+                </div>
+            </section>
+
+            <div class="composer">
+                <div class="input-wrapper">
+                    <textarea id="questionInput" rows="1"
+                        placeholder="Ask a question about your company documents..."></textarea>
+                    <button id="sendBtn" aria-label="Send question">↑</button>
+                </div>
+                <p class="disclaimer">Nimbus AI answers using your connected company knowledge base.</p>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
