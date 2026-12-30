@@ -1,0 +1,22 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+
+# Secrets
+.env
+credentials.json
+token.json
+
+# Generated storage
+storage/
+
+# Dataset
+nimbus_sample_data/
+nimbus_sample_data.zip
+
+# macOS
+.DS_Store
+
+# Testing
+.pytest_cache/
